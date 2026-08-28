@@ -1,8 +1,8 @@
 # Agent Installation | Agent 安装指南
 
-This guide covers NanoLink Agent installation on Linux, macOS, and Windows.
+This guide covers NanoOps Agent installation on Linux, macOS, and Windows.
 
-本指南介绍如何在 Linux、macOS 和 Windows 上安装 NanoLink Agent。
+本指南介绍如何在 Linux、macOS 和 Windows 上安装 NanoOps Agent。
 
 ---
 
@@ -92,9 +92,9 @@ irm https://raw.githubusercontent.com/chenqi92/NanoLink/main/agent/scripts/insta
 
 ## Configuration | 配置文件
 
-Configuration file location: `/etc/nanolink/nanolink.yaml` (Linux/macOS) or `%ProgramData%\NanoLink\nanolink.yaml` (Windows)
+Configuration file location: `/etc/nanolink/nanolink.yaml` (Linux/macOS) or `%ProgramData%\NanoOps\nanolink.yaml` (Windows)
 
-配置文件位置：`/etc/nanolink/nanolink.yaml` (Linux/macOS) 或 `%ProgramData%\NanoLink\nanolink.yaml` (Windows)
+配置文件位置：`/etc/nanolink/nanolink.yaml` (Linux/macOS) 或 `%ProgramData%\NanoOps\nanolink.yaml` (Windows)
 
 ### Example Configuration | 配置示例
 

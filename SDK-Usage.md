@@ -1,8 +1,8 @@
 # SDK Usage | SDK 使用指南
 
-NanoLink provides SDKs for Java, Go, and Python to embed monitoring capabilities into your existing services.
+NanoOps provides SDKs for Java, Go, and Python to embed monitoring capabilities into your existing services.
 
-NanoLink 提供 Java、Go 和 Python SDK，用于将监控能力集成到现有服务中。
+NanoOps 提供 Java、Go 和 Python SDK，用于将监控能力集成到现有服务中。
 
 ---
 
@@ -176,7 +176,7 @@ import (
 var nlServer *nanolink.Server
 
 func main() {
-    // Start NanoLink server
+    // Start NanoOps server
     nlServer = nanolink.NewServer(nanolink.Config{
         WsPort:   9100,
         GrpcPort: 39100,
@@ -258,7 +258,7 @@ async def lifespan(app: FastAPI):
     config = ServerConfig(ws_port=9100, grpc_port=39100)
     nl_server = NanoLinkServer(config)
     
-    # Start NanoLink in background
+    # Start NanoOps in background
     import asyncio
     asyncio.create_task(nl_server.run_forever())
     yield

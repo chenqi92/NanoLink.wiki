@@ -1,8 +1,8 @@
 # Demo Guide | Demo 使用指南
 
-This guide covers using NanoLink demo projects to quickly set up a monitoring server.
+This guide covers using NanoOps demo projects to quickly set up a monitoring server.
 
-本指南介绍如何使用 NanoLink 示例项目快速搭建监控服务。
+本指南介绍如何使用 NanoOps 示例项目快速搭建监控服务。
 
 ---
 
@@ -27,7 +27,7 @@ This guide covers using NanoLink demo projects to quickly set up a monitoring se
 
 All demos provide:
 - REST API for querying agents and metrics | 查询 Agent 和指标的 REST API
-- Built-in NanoLink Dashboard | 内置 NanoLink Dashboard
+- Built-in NanoOps Dashboard | 内置 NanoOps Dashboard
 - Command execution on remote agents | 远程 Agent 命令执行
 
 ---
@@ -143,7 +143,7 @@ import (
 )
 
 func main() {
-    // Start NanoLink
+    // Start NanoOps
     nlServer := nanolink.NewServer(nanolink.Config{
         WsPort:   9100,
         GrpcPort: 39100,

@@ -1,8 +1,8 @@
 # Dashboard Configuration | Dashboard 配置
 
-This guide covers NanoLink Dashboard usage and configuration.
+This guide covers NanoOps Dashboard usage and configuration.
 
-本指南介绍 NanoLink Dashboard 的使用和配置。
+本指南介绍 NanoOps Dashboard 的使用和配置。
 
 ---
 

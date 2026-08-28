@@ -1,8 +1,8 @@
 # Server Deployment | 服务端部署指南
 
-This guide covers deploying NanoLink Server using Docker or standalone binaries.
+This guide covers deploying NanoOps Server using Docker or standalone binaries.
 
-本指南介绍使用 Docker 或独立二进制文件部署 NanoLink 服务端。
+本指南介绍使用 Docker 或独立二进制文件部署 NanoOps 服务端。
 
 ---
 
@@ -142,7 +142,7 @@ nanolink-server-windows-amd64.exe -c config.yaml
 # Create service file | 创建服务文件
 sudo cat > /etc/systemd/system/nanolink-server.service << 'EOF'
 [Unit]
-Description=NanoLink Server
+Description=NanoOps Server
 After=network.target
 
 [Service]

@@ -1,8 +1,8 @@
 # App Connection | App 接入指南
 
-This guide covers downloading and connecting NanoLink desktop applications to the server.
+This guide covers downloading and connecting NanoOps desktop applications to the server.
 
-本指南介绍下载 NanoLink 桌面应用并连接到服务端。
+本指南介绍下载 NanoOps 桌面应用并连接到服务端。
 
 ---
 
@@ -46,7 +46,7 @@ Download from [GitHub Releases](https://github.com/chenqi92/NanoLink/releases):
 
 1. Download the `.dmg` file | 下载 `.dmg` 文件
 2. Open the DMG | 打开 DMG 文件
-3. Drag NanoLink to Applications | 拖动 NanoLink 到应用程序
+3. Drag NanoOps to Applications | 拖动 NanoOps 到应用程序
 4. Right-click and select "Open" (first time) | 首次运行右键选择"打开"
 
 > **Note**: On first launch, macOS may require you to allow the app in System Preferences > Security & Privacy.
@@ -59,7 +59,7 @@ Download from [GitHub Releases](https://github.com/chenqi92/NanoLink/releases):
 
 ### Initial Configuration | 初始配置
 
-1. Launch NanoLink desktop app | 启动 NanoLink 桌面应用
+1. Launch NanoOps desktop app | 启动 NanoOps 桌面应用
 2. Click "Add Server" or "Settings" | 点击"添加服务器"或"设置"
 3. Enter server information | 输入服务器信息
 
@@ -118,8 +118,8 @@ Use HTTPS: ✗
 
 | OS | Path | 操作系统 | 路径 |
 |----|------|---------|------|
-| Windows | `%APPDATA%\NanoLink\config.json` | Windows | `%APPDATA%\NanoLink\config.json` |
-| macOS | `~/Library/Application Support/NanoLink/config.json` | macOS | `~/Library/Application Support/NanoLink/config.json` |
+| Windows | `%APPDATA%\NanoOps\config.json` | Windows | `%APPDATA%\NanoOps\config.json` |
+| macOS | `~/Library/Application Support/NanoOps/config.json` | macOS | `~/Library/Application Support/NanoOps/config.json` |
 
 ### Example Configuration | 配置示例
 

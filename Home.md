@@ -1,12 +1,12 @@
-# NanoLink Wiki
+# NanoOps Wiki
 
 [![Test](https://github.com/chenqi92/NanoLink/actions/workflows/test.yml/badge.svg)](https://github.com/chenqi92/NanoLink/actions/workflows/test.yml)
 [![Release](https://github.com/chenqi92/NanoLink/actions/workflows/release.yml/badge.svg)](https://github.com/chenqi92/NanoLink/actions/workflows/release.yml)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**NanoLink** is a lightweight, cross-platform server monitoring system.
+**NanoOps** is a lightweight, cross-platform server monitoring system.
 
-**NanoLink** 是一个轻量级、跨平台的服务器监控系统。
+**NanoOps** 是一个轻量级、跨平台的服务器监控系统。
 
 ---
 
@@ -29,7 +29,7 @@
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                              Target Server                                   │
 │  ┌───────────────────────────────────────────────────────────────────────┐  │
-│  │                         NanoLink Agent (Rust)                          │  │
+│  │                         NanoOps Agent (Rust)                          │  │
 │  │  ┌─────────┐ ┌─────────┐ ┌─────────┐ ┌─────────┐ ┌─────────┐          │  │
 │  │  │   CPU   │ │  Memory │ │  Disk   │ │ Network │ │   GPU   │          │  │
 │  │  └────┬────┘ └────┬────┘ └────┬────┘ └────┬────┘ └────┬────┘          │  │
@@ -44,7 +44,7 @@
                         gRPC (Port 39100) / WebSocket (Port 9100)
                                    │
                         ┌──────────▼──────────┐
-                        │   NanoLink Server   │
+                        │   NanoOps Server   │
                         │  (SDK / Apps)       │
                         └──────────┬──────────┘
                                    │
